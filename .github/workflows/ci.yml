@@ -23,6 +23,11 @@ jobs:
       - name: Style
         run: brew style galjos/odh/odh
 
+      # Homebrew now refuses to audit an untrusted tap. The tap here is the
+      # workspace we just checked out, so trusting it is expected in CI.
+      - name: Trust tap
+        run: brew trust galjos/odh
+
       - name: Audit
         run: brew audit --strict --online galjos/odh/odh
 
