@@ -1,8 +1,8 @@
 class Odh < Formula
   desc "Agent-friendly CLI for public Open Data Hub APIs"
   homepage "https://github.com/galjos/odh-cli"
-  url "https://github.com/galjos/odh-cli/archive/refs/tags/v0.7.2.tar.gz"
-  sha256 "361c86eddcc8897a182f7330a9db4ca737c5029d4fea00007936465b260ec30d"
+  url "https://github.com/galjos/odh-cli/archive/refs/tags/v0.7.3.tar.gz"
+  sha256 "263b8192e949bcdb7da0f04dcec1e38ed8b2a948f99485134dddfecdbf45bb7e"
   license "MPL-2.0"
   head "https://github.com/galjos/odh-cli.git", branch: "main"
 
@@ -12,8 +12,8 @@ class Odh < Formula
     ldflags = %W[
       -s -w
       -X github.com/galjos/odh-cli/internal/version.Version=#{version}
-      -X github.com/galjos/odh-cli/internal/version.Commit=086ae23582fb
-      -X github.com/galjos/odh-cli/internal/version.Date=2026-11-28T17:32:27Z
+      -X github.com/galjos/odh-cli/internal/version.Commit=5725af252192
+      -X github.com/galjos/odh-cli/internal/version.Date=2026-11-29T15:48:57Z
     ]
 
     system "go", "build", *std_go_args(ldflags: ldflags), "./cmd/odh"
